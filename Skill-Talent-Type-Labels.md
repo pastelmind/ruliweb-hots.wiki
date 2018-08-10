@@ -1,21 +1,13 @@
 # Skill & Talent Types
 ## HotS Client Styles
 
-* ![Ability Upgrade](http://i1.ruliweb.com/img/18/08/07/1651405095119dc2c.png)
-  **<span style="color: #684DCA">일반 기술</span>**
-  &rarr; **<span style="color: #87d">일반 기술</span>**
-* ![Heroic Upgrade ](http://i2.ruliweb.com/img/18/08/07/1651405069c19dc2c.png)
-  **<span style="color: #CA8B4D">궁극기</span>**
-  &rarr; **<span style="color: #da7">궁극기</span>**
-* ![Passive Upgrade](http://i1.ruliweb.com/img/18/08/07/1651405088419dc2c.png)
-  **<span style="color: #3CA997">지속 효과</span>**
-  &rarr; **<span style="color: #6ba">지속 효과</span>**
-* ![Active Upgrade ](http://i3.ruliweb.com/img/18/08/11/165246b734f19dc2c.png)
-  **<span style="color: #CD558E">사용 효과</span>**
-  &rarr; **<span style="color: #d7a">사용 효과</span>**
-* ![Misc Upgrade   ](http://i3.ruliweb.com/img/18/08/11/165246b692d19dc2c.png)
-  **<span style="color: #A682DC">??????</span>**
-  &rarr; **<span style="color: #b9d">??????</span>**<sup>&dagger;</sup>
+| Skill/Talent Type | Upgrade Arrow | Default Color | Brighter (3:1 mix with #FFFFFF) |
+|:-----------------:|:-------------:|:-------------:|:--------------:|
+| Basic Ability | ![Ability Upgrade Arrow](http://i1.ruliweb.com/img/18/08/07/1651405095119dc2c.png) | ![#684DCA](http://placehold.it/15/684DCA?text=+) `#684DCA` | ![#87d](http://placehold.it/15/87d?text=+) `#87d` |
+| Heroic Ability | ![Heroic Upgrade Arrow](http://i2.ruliweb.com/img/18/08/07/1651405069c19dc2c.png) | ![#CA8B4D](http://placehold.it/15/CA8B4D?text=+) `#CA8B4D` | ![#da7](http://placehold.it/15/da7?text=+) `#da7` |
+| Passive | ![Passive Upgrade Arrow](http://i1.ruliweb.com/img/18/08/07/1651405088419dc2c.png) | ![#3CA997](http://placehold.it/15/3CA997?text=+) `#3CA997` | ![#6ba](http://placehold.it/15/6ba?text=+) `#6ba` |
+| Active | ![Active Upgrade Arrow](http://i3.ruliweb.com/img/18/08/11/165246b734f19dc2c.png) | ![#CD558E](http://placehold.it/15/CD558E?text=+) `#CD558E` | ![#d7a](http://placehold.it/15/d7a?text=+) `#d7a` |
+| (Unused)<sup>&dagger;</sup> | ![Unused Upgrade Arrow](http://i3.ruliweb.com/img/18/08/11/165246b692d19dc2c.png) | ![#A682DC](http://placehold.it/15/A682DC?text=+) `#A682DC` | ![#b9d](http://placehold.it/15/b9d?text=+) `#b9d` |
 
 &dagger; *This color is not actually used in-game, but is specified in the data files as the "desaturation color" for the arrow icon.*
 
