@@ -1,4 +1,3 @@
-# Skill & Talent Types
 ## HotS Client Styles
 
 | Skill/Talent Type | Upgrade Arrow | Default Color | Brighter (3:1 mix with #FFFFFF) |
