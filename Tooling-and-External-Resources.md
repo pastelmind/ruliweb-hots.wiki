@@ -2,7 +2,7 @@ Here's a list of 3rd-party tools and resources that I either use or is intereste
 
 This is similar to [awesome lists](https://github.com/sindresorhus/awesome), but I don't want to call this that. Awesome lists are glorified reinventions of social bookmarking with a fancy marketing name.
 
-# JavaScript Tools
+# 🔨 JavaScript Tools
 
 ## 📦 Bundlers
 
