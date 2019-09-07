@@ -35,7 +35,7 @@ Things I need:
 
 List of potential frameworks:
 
-* [AVA](https://github.com/avajs/ava): Smaller than Jest. It's built by Sindre Sorhus, who is a strong advocate of micro-packages in the JavaScript ecosystem--which I personally disagree with.
+* [AVA](https://github.com/avajs/ava): Smaller than Jest. It's built by [Sindre Sorhus](https://sindresorhus.com/), who is a strong advocate of micro-packages in the JavaScript ecosystem--which I personally disagree with.
     * **Install size: 27MB**
 * [Jest](https://jestjs.io): Lots of good features. Very big, though.
     * **Install size: 47MB**
