@@ -33,14 +33,14 @@ Things I need:
 * Snapshot Testing
 * Should be able to test ES6 Modules (not a big problem since we have [esm](https://github.com/standard-things/esm))
 
-List of potential frameworks:
+List of frameworks considered:
 
+* **[Mocha](https://mochajs.org/)**: The one I'm using now. Pretty decent and lightweight. It's just a test runner, though, and requires a separate snapshot testing package, such as [snap-shot-it](https://github.com/bahmutov/snap-shot-it).
+    * **Install size: 16MB with snap-shot-it**
 * [AVA](https://github.com/avajs/ava): Smaller than Jest. It's built by [Sindre Sorhus](https://sindresorhus.com/), who is a strong advocate of micro-packages in the JavaScript ecosystem--which I personally disagree with.
     * **Install size: 27MB**
 * [Jest](https://jestjs.io): Lots of good features. Very big, though.
     * **Install size: 47MB**
-* [Mocha](https://mochajs.org/): The one I'm using now. Pretty decent and lightweight. It's just a test runner, though, and requires a separate snapshot testing package, such as [snap-shot-it](https://github.com/bahmutov/snap-shot-it).
-    * **Install size: 11MB** or 16MB with snap-shot-it
 
 Note: It appears that using **esm** breaks code coverage tools like [Istanbul](https://istanbul.js.org/).
 
